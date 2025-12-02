@@ -1,0 +1,5 @@
+{
+  "name": "SimplERP IBPT Manager",
+  "description": "Dashboard for managing IBPT NCM synchronization, viewing history, and triggering manual updates.",
+  "requestFramePermissions": []
+}
